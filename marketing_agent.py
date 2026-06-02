@@ -1,13 +1,32 @@
+
 import streamlit as st
 from google import genai
 from google.genai import types
 
-# --- WEBSITE CONFIGURATION ---
+# 1. First, set up the webpage settings
 st.set_page_config(page_title="AI Marketing Agent", page_icon="🚀", layout="centered")
 
-st.title("🤖 AI Marketing Campaign Generator")
-st.write("Enter your product and target audience below to generate a full marketing strategy instantly.")
+# 2. Right here is where you paste the background code!
+background_image_url = "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?q=80&w=1920&auto=format&fit=crop"
 
+st.markdown(
+    f"""
+    <style>
+    .stApp {{
+        background-image: url("{background_image_url}");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }}
+    </style>
+    """,
+    unsafe_allow_html=True
+)
+
+# 3. Then the rest of your app code follows below...
+st.title("🤖 AI Marketing Campaign Generator")
+# ... (rest of your code keeps going)
 # A cool info box for the user
 st.info("💡 Pro-Tip: Be as specific as possible with your target audience for better marketing copy!")
 
